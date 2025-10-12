@@ -1,0 +1,174 @@
+---
+import Container from './Container.astro';
+import Button from './Button.astro';
+import { ArrowRight, Map, Users, TrendingUp, Shield, Zap, Heart, Globe, Award } from 'lucide-astro';
+---
+
+<section class="section-padding bg-gradient-to-b from-white via-primary-subtle/30 to-white">
+  <Container>
+    <!-- Header -->
+    <div class="text-center max-w-3xl mx-auto mb-16">
+      <h2 class="font-display text-3xl md:text-5xl font-bold text-foreground mb-4">
+        todo lo que necesitas para <span class="text-primary">explorar sin límites</span>
+      </h2>
+      <p class="text-lg md:text-xl text-muted">
+        una plataforma completa diseñada para ciclistas que buscan más
+      </p>
+    </div>
+
+    <!-- Bento Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-4 lg:grid-cols-6 gap-4 md:gap-6 auto-rows-auto">
+      
+      <!-- Feature 1: Generador Inteligente (Large) -->
+      <div class="md:col-span-2 lg:col-span-4 md:row-span-2 bg-gradient-to-br from-primary/10 to-primary/5 rounded-3xl p-8 md:p-10 border border-border hover:shadow-2xl transition-all duration-300 group">
+        <div class="flex flex-col h-full justify-between">
+          <div>
+            <div class="w-14 h-14 bg-primary rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+              <Zap size={28} class="text-foreground" />
+            </div>
+            <h3 class="font-display text-2xl md:text-3xl font-bold text-foreground mb-4">
+              generador inteligente de rutas
+            </h3>
+            <p class="text-muted text-base md:text-lg mb-6">
+              algoritmos avanzados que analizan elevación, tipo de superficie, puntos de interés y tus preferencias para crear la ruta perfecta
+            </p>
+            <ul class="space-y-3">
+              <li class="flex items-center gap-3 text-foreground">
+                <div class="w-1.5 h-1.5 bg-primary rounded-full"></div>
+                <span>optimización multi-parámetro</span>
+              </li>
+              <li class="flex items-center gap-3 text-foreground">
+                <div class="w-1.5 h-1.5 bg-primary rounded-full"></div>
+                <span>adaptación a nivel de forma</span>
+              </li>
+              <li class="flex items-center gap-3 text-foreground">
+                <div class="w-1.5 h-1.5 bg-primary rounded-full"></div>
+                <span>evita zonas peligrosas</span>
+              </li>
+            </ul>
+          </div>
+          <div class="mt-8">
+            <Button variant="primary" size="md">
+              <span>probar ahora</span>
+              <ArrowRight size={18} />
+            </Button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Feature 2: Comunidad -->
+      <div class="md:col-span-2 lg:col-span-2 bg-gradient-to-br from-secondary/10 to-secondary/5 rounded-3xl p-6 md:p-8 border border-border hover:shadow-xl transition-all duration-300 group">
+        <div class="w-12 h-12 bg-secondary rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+          <Users size={24} class="text-background" />
+        </div>
+        <h3 class="font-display text-xl md:text-2xl font-bold text-foreground mb-3">
+          comunidad activa
+        </h3>
+        <p class="text-muted mb-4">
+          ratings, comentarios y fotos de rutas validadas por ciclistas reales
+        </p>
+        <div class="flex items-center gap-2 text-sm text-foreground font-semibold">
+          <div class="flex -space-x-2">
+            <div class="w-8 h-8 bg-primary rounded-full border-2 border-white"></div>
+            <div class="w-8 h-8 bg-secondary rounded-full border-2 border-white"></div>
+            <div class="w-8 h-8 bg-accent rounded-full border-2 border-white"></div>
+          </div>
+          <span>+12,000 ciclistas</span>
+        </div>
+      </div>
+
+      <!-- Feature 3: Seguridad -->
+      <div class="md:col-span-2 lg:col-span-2 bg-gradient-to-br from-success/10 to-success/5 rounded-3xl p-6 md:p-8 border border-border hover:shadow-xl transition-all duration-300 group">
+        <div class="w-12 h-12 bg-success rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+          <Shield size={24} class="text-white" />
+        </div>
+        <h3 class="font-display text-xl md:text-2xl font-bold text-foreground mb-3">
+          rutas seguras
+        </h3>
+        <p class="text-muted mb-4">
+          información verificada sobre calidad de asfalto, tráfico y zonas de riesgo
+        </p>
+        <div class="inline-flex items-center gap-2 bg-success/20 text-success px-3 py-1.5 rounded-lg text-sm font-semibold">
+          <Shield size={16} />
+          <span>verificado por la comunidad</span>
+        </div>
+      </div>
+
+      <!-- Feature 4: Estadísticas -->
+      <div class="md:col-span-2 bg-gradient-to-br from-accent/10 to-accent/5 rounded-3xl p-6 md:p-8 border border-border hover:shadow-xl transition-all duration-300 group">
+        <div class="w-12 h-12 bg-accent rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+          <TrendingUp size={24} class="text-white" />
+        </div>
+        <h3 class="font-display text-xl font-bold text-foreground mb-3">
+          análisis detallado
+        </h3>
+        <p class="text-muted text-sm">
+          elevación, distancia, dificultad y más
+        </p>
+      </div>
+
+      <!-- Feature 5: Mapas -->
+      <div class="md:col-span-2 lg:col-span-2 md:row-span-2 bg-gradient-to-br from-primary-dark/10 to-primary-dark/5 rounded-3xl p-6 md:p-8 border border-border hover:shadow-xl transition-all duration-300 group relative overflow-hidden">
+        <div class="relative z-10">
+          <div class="w-12 h-12 bg-primary-dark rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+            <Map size={24} class="text-white" />
+          </div>
+          <h3 class="font-display text-xl md:text-2xl font-bold text-foreground mb-3">
+            mapas detallados
+          </h3>
+          <p class="text-muted">
+            visualización del terreno.
+          </p>
+        </div>
+      </div>
+
+      <!-- Feature 6: Global -->
+      <div class="md:col-span-2 bg-gradient-to-br from-foreground/5 to-foreground/10 rounded-3xl p-6 md:p-8 border border-border hover:shadow-xl transition-all duration-300 group">
+        <div class="w-12 h-12 bg-foreground rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+          <Globe size={24} class="text-background" />
+        </div>
+        <h3 class="font-display text-xl font-bold text-foreground mb-3">
+          cobertura global
+        </h3>
+        <p class="text-muted text-sm mb-3">
+          rutas en más de 50 países
+        </p>
+      </div>
+
+      <!-- Feature 7: Eventos -->
+      <div class="md:col-span-2 lg:col-span-4 bg-gradient-to-br from-primary/5 to-secondary/5 rounded-3xl p-6 md:p-8 border border-border hover:shadow-xl transition-all duration-300 group">
+        <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+          <div class="flex-1">
+            <div class="w-12 h-12 bg-secondary rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+              <Award size={24} class="text-background" />
+            </div>
+            <h3 class="font-display text-xl md:text-2xl font-bold text-foreground mb-3">
+              herramienta para organizadores de eventos
+            </h3>
+            <p class="text-muted">
+              diseña eventos profesionales con validación de normativas, simulador de flujo y generador de puntos de control
+            </p>
+          </div>
+          <Button variant="outline" size="sm">
+            <span>saber más</span>
+            <ArrowRight size={16} />
+          </Button>
+        </div>
+      </div>
+
+      <!-- Feature 8: Personalización -->
+      <div class="md:col-span-2 bg-gradient-to-br from-error/10 to-error/5 rounded-3xl p-6 md:p-8 border border-border hover:shadow-xl transition-all duration-300 group">
+        <div class="w-12 h-12 bg-error rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+          <Heart size={24} class="text-white" />
+        </div>
+        <h3 class="font-display text-xl font-bold text-foreground mb-3">
+          rutas a tu medida
+        </h3>
+        <p class="text-muted text-sm">
+          personaliza según tus objetivos, nivel y preferencias de terreno
+        </p>
+      </div>
+
+    </div>
+  </Container>
+</section>
