@@ -1,0 +1,127 @@
+---
+import Container from './Container.astro';
+import Button from './Button.astro';
+import { ArrowRight, Play, ArrowDown } from 'lucide-astro';
+---
+
+<section class="relative min-h-[85vh] md:min-h-[90vh] flex items-center overflow-hidden">
+  <!-- Background Image -->
+  <div class="absolute inset-0 z-0">
+    <img
+      src="/map.png"
+      alt="Mapa de ruta de ciclismo"
+      class="w-full h-full object-cover"
+    />
+    <!-- Dark overlay for better text contrast -->
+    <div class="absolute inset-0 bg-gradient-to-br from-black/60 via-black/50 to-black/70"></div>
+
+    <!-- Accent gradient overlays -->
+    <div class="absolute top-0 left-0 w-full h-full bg-gradient-to-br from-primary/20 via-transparent to-accent/10"></div>
+  </div>
+
+  <!-- Route line overlay on background -->
+  <svg class="absolute inset-0 w-full h-full pointer-events-none z-[1] opacity-40" viewBox="0 0 1200 800" fill="none">
+    <path
+      d="M 100 600 Q 300 400, 500 500 T 900 350 L 1100 400"
+      stroke="#FFD21D"
+      stroke-width="6"
+      fill="none"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      opacity="0.8"
+      style="filter: drop-shadow(0 4px 8px rgba(255, 210, 29, 0.3));"
+    />
+    <!-- Markers -->
+    <circle cx="100" cy="600" r="12" fill="#22c55e" stroke="white" stroke-width="3" opacity="0.9"/>
+    <circle cx="500" cy="500" r="12" fill="#FFD21D" stroke="white" stroke-width="3" opacity="0.9"/>
+    <circle cx="1100" cy="400" r="12" fill="#ef4444" stroke="white" stroke-width="3" opacity="0.9"/>
+  </svg>
+
+  <!-- Content -->
+  <Container class="relative z-10 py-20 md:py-32">
+    <div class="max-w-4xl mx-auto text-center space-y-8">
+      <!-- Main Heading -->
+      <div class="space-y-6">
+        <h1 class="font-display text-4xl md:text-5xl lg:text-7xl font-bold leading-tight text-white drop-shadow-2xl">
+          genera rutas de ciclismo
+          <span class="block text-primary drop-shadow-[0_0_30px_rgba(255,210,29,0.5)]">perfectas en segundos</span>
+        </h1>
+        <p class="text-xl md:text-2xl text-white/90 max-w-3xl mx-auto drop-shadow-lg">
+          descubre nuevas rutas personalizadas con algoritmos inteligentes.
+          reduce 70% del tiempo de planificación y pedalea con confianza.
+        </p>
+      </div>
+
+      <!-- CTAs -->
+      <div class="flex flex-col sm:flex-row gap-4 justify-center items-center pt-4">
+        <Button variant="primary" size="lg" class="shadow-2xl ">
+          <span>generar mi primera ruta</span>
+          <ArrowRight size={20} />
+        </Button>
+        <Button variant="outline" size="lg" class="bg-white/10 backdrop-blur-sm border-white text-white hover:bg-white hover:text-black shadow-xl">
+          <Play size={20} />
+          <span>ver cómo funciona</span>
+        </Button>
+      </div>
+
+      <!-- Stats Cards -->
+      <div class="grid grid-cols-3 gap-4 md:gap-6 pt-12 max-w-3xl mx-auto">
+        <div class="bg-white/10 backdrop-blur-md rounded-xl p-4 md:p-6 border border-white/20 shadow-xl hover:bg-white/20 transition-all">
+          <div class="font-bold text-3xl md:text-4xl text-primary drop-shadow-lg">10,000+</div>
+          <div class="text-sm md:text-base text-white/90 mt-1">rutas generadas</div>
+        </div>
+        <div class="bg-white/10 backdrop-blur-md rounded-xl p-4 md:p-6 border border-white/20 shadow-xl hover:bg-white/20 transition-all">
+          <div class="font-bold text-3xl md:text-4xl text-primary drop-shadow-lg">500+</div>
+          <div class="text-sm md:text-base text-white/90 mt-1">eventos organizados</div>
+        </div>
+        <div class="bg-white/10 backdrop-blur-md rounded-xl p-4 md:p-6 border border-white/20 shadow-xl hover:bg-white/20 transition-all">
+          <div class="font-bold text-3xl md:text-4xl text-primary drop-shadow-lg">50+</div>
+          <div class="text-sm md:text-base text-white/90 mt-1">países</div>
+        </div>
+      </div>
+    </div>
+  </Container>
+</section>
+
+<style>
+  @keyframes float {
+    0%, 100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-12px);
+    }
+  }
+
+  @keyframes bounce {
+    0%, 100% {
+      transform: translateX(-50%) translateY(0);
+    }
+    50% {
+      transform: translateX(-50%) translateY(-10px);
+    }
+  }
+
+  @keyframes scroll {
+    0% {
+      transform: translateY(0);
+      opacity: 1;
+    }
+    100% {
+      transform: translateY(12px);
+      opacity: 0;
+    }
+  }
+
+  .animate-float {
+    animation: float 4s ease-in-out infinite;
+  }
+
+  .animate-bounce {
+    animation: bounce 2s ease-in-out infinite;
+  }
+
+  .animate-scroll {
+    animation: scroll 2s ease-in-out infinite;
+  }
+</style>

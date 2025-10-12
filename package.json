@@ -1,0 +1,32 @@
+{
+  "name": "ranndoner-landing",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Landing page for Ranndoner cycling route platform",
+  "scripts": {
+    "dev": "astro dev",
+    "start": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/polaarts/proyecto-indies.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/polaarts/proyecto-indies/issues"
+  },
+  "homepage": "https://github.com/polaarts/proyecto-indies#readme",
+  "dependencies": {
+    "@astrojs/tailwind": "^6.0.2",
+    "@fontsource/inter": "^5.2.8",
+    "@fontsource/jetbrains-mono": "^5.2.8",
+    "@fontsource/manrope": "^5.2.8",
+    "astro": "^5.14.4",
+    "lucide-astro": "^0.545.0",
+    "tailwindcss": "^3.4.18"
+  }
+}

@@ -1,0 +1,101 @@
+---
+import Container from './Container.astro';
+import Card from './Card.astro';
+import { Zap, ShieldCheck, Users } from 'lucide-astro';
+---
+
+<section class="section-padding bg-white">
+  <Container>
+    <div class="text-center mb-16">
+      <h2 class="font-display text-3xl md:text-4xl lg:text-5xl font-bold text-foreground mb-4">
+        todo lo que necesitas para pedalear mejor
+      </h2>
+      <p class="text-lg text-muted max-w-3xl mx-auto">
+        tecnología avanzada al servicio de tu pasión por el ciclismo
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+      <!-- Feature 1: Generador Inteligente -->
+      <Card class="text-center">
+        <div class="mb-6">
+          <div class="w-16 h-16 bg-primary rounded-2xl mx-auto flex items-center justify-center mb-4 transform transition-transform hover:scale-110">
+            <Zap size={32} class="text-foreground" />
+          </div>
+          <h3 class="font-display text-2xl font-semibold mb-3">rutas personalizadas en segundos</h3>
+          <p class="text-muted leading-relaxed">
+            algoritmos avanzados que analizan terreno, elevación y tus preferencias para crear la ruta perfecta según tu nivel y objetivos.
+          </p>
+        </div>
+        <ul class="space-y-2 text-left">
+          <li class="flex items-center gap-2 text-sm">
+            <div class="w-1.5 h-1.5 bg-primary rounded-full"></div>
+            <span>análisis multi-parámetro instantáneo</span>
+          </li>
+          <li class="flex items-center gap-2 text-sm">
+            <div class="w-1.5 h-1.5 bg-primary rounded-full"></div>
+            <span>adaptado a tu nivel de forma física</span>
+          </li>
+          <li class="flex items-center gap-2 text-sm">
+            <div class="w-1.5 h-1.5 bg-primary rounded-full"></div>
+            <span>múltiples opciones para elegir</span>
+          </li>
+        </ul>
+      </Card>
+
+      <!-- Feature 2: Seguridad Primero -->
+      <Card class="text-center">
+        <div class="mb-6">
+          <div class="w-16 h-16 bg-success/20 rounded-2xl mx-auto flex items-center justify-center mb-4 transform transition-transform hover:scale-110">
+            <ShieldCheck size={32} class="text-success" />
+          </div>
+          <h3 class="font-display text-2xl font-semibold mb-3">información validada por la comunidad</h3>
+          <p class="text-muted leading-relaxed">
+            calificaciones reales, reportes en tiempo real y alertas de tráfico de miles de ciclistas que ya recorrieron las rutas.
+          </p>
+        </div>
+        <ul class="space-y-2 text-left">
+          <li class="flex items-center gap-2 text-sm">
+            <div class="w-1.5 h-1.5 bg-success rounded-full"></div>
+            <span>ratings y reviews de la comunidad</span>
+          </li>
+          <li class="flex items-center gap-2 text-sm">
+            <div class="w-1.5 h-1.5 bg-success rounded-full"></div>
+            <span>alertas de condiciones en tiempo real</span>
+          </li>
+          <li class="flex items-center gap-2 text-sm">
+            <div class="w-1.5 h-1.5 bg-success rounded-full"></div>
+            <span>puntos de avituallamiento verificados</span>
+          </li>
+        </ul>
+      </Card>
+
+      <!-- Feature 3: Para Organizadores -->
+      <Card class="text-center">
+        <div class="mb-6">
+          <div class="w-16 h-16 bg-accent/20 rounded-2xl mx-auto flex items-center justify-center mb-4 transform transition-transform hover:scale-110">
+            <Users size={32} class="text-accent" />
+          </div>
+          <h3 class="font-display text-2xl font-semibold mb-3">organiza eventos profesionales</h3>
+          <p class="text-muted leading-relaxed">
+            herramientas de planificación avanzadas, simulación de flujo de participantes y gestión logística completa para gran fondos.
+          </p>
+        </div>
+        <ul class="space-y-2 text-left">
+          <li class="flex items-center gap-2 text-sm">
+            <div class="w-1.5 h-1.5 bg-accent rounded-full"></div>
+            <span>diseño asistido por ia con normativas</span>
+          </li>
+          <li class="flex items-center gap-2 text-sm">
+            <div class="w-1.5 h-1.5 bg-accent rounded-full"></div>
+            <span>simulador de flujo de participantes</span>
+          </li>
+          <li class="flex items-center gap-2 text-sm">
+            <div class="w-1.5 h-1.5 bg-accent rounded-full"></div>
+            <span>exportación para GPS y comunicación</span>
+          </li>
+        </ul>
+      </Card>
+    </div>
+  </Container>
+</section>

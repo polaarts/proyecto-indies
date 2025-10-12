@@ -1,0 +1,133 @@
+---
+import Container from './Container.astro';
+import Card from './Card.astro';
+import { AlertTriangle, CheckCircle2, Clock, MapPin, TrendingUp, Shield } from 'lucide-astro';
+---
+
+<section class="section-padding bg-background-secondary">
+  <Container>
+    <div class="text-center mb-16">
+      <h2 class="font-display text-3xl md:text-4xl lg:text-5xl font-bold text-foreground mb-4">
+        los desafíos del ciclismo de ruta
+      </h2>
+      <p class="text-lg text-muted max-w-3xl mx-auto">
+        planificar rutas seguras y óptimas consume tiempo valioso que podrías usar pedaleando
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- Problem 1 -->
+      <Card>
+        <div class="flex items-start gap-4">
+          <div class="flex-shrink-0 w-12 h-12 bg-error/10 rounded-lg flex items-center justify-center">
+            <Clock size={24} class="text-error" />
+          </div>
+          <div>
+            <h3 class="font-semibold text-lg mb-2">tiempo perdido</h3>
+            <p class="text-sm text-muted mb-3">
+              horas buscando rutas en mapas y apps, sin garantía de calidad
+            </p>
+            <div class="flex items-center gap-2 text-success">
+              <CheckCircle2 size={16} />
+              <span class="text-sm font-medium">70% menos tiempo de planificación</span>
+            </div>
+          </div>
+        </div>
+      </Card>
+
+      <!-- Problem 2 -->
+      <Card>
+        <div class="flex items-start gap-4">
+          <div class="flex-shrink-0 w-12 h-12 bg-error/10 rounded-lg flex items-center justify-center">
+            <AlertTriangle size={24} class="text-error" />
+          </div>
+          <div>
+            <h3 class="font-semibold text-lg mb-2">riesgo de seguridad</h3>
+            <p class="text-sm text-muted mb-3">
+              rutas con tráfico peligroso o condiciones desconocidas
+            </p>
+            <div class="flex items-center gap-2 text-success">
+              <CheckCircle2 size={16} />
+              <span class="text-sm font-medium">información validada por la comunidad</span>
+            </div>
+          </div>
+        </div>
+      </Card>
+
+      <!-- Problem 3 -->
+      <Card>
+        <div class="flex items-start gap-4">
+          <div class="flex-shrink-0 w-12 h-12 bg-error/10 rounded-lg flex items-center justify-center">
+            <MapPin size={24} class="text-error" />
+          </div>
+          <div>
+            <h3 class="font-semibold text-lg mb-2">rutas Repetitivas</h3>
+            <p class="text-sm text-muted mb-3">
+              siempre las mismas rutas por falta de opciones conocidas
+            </p>
+            <div class="flex items-center gap-2 text-success">
+              <CheckCircle2 size={16} />
+              <span class="text-sm font-medium">40% más variedad explorada</span>
+            </div>
+          </div>
+        </div>
+      </Card>
+
+      <!-- Problem 4 -->
+      <Card>
+        <div class="flex items-start gap-4">
+          <div class="flex-shrink-0 w-12 h-12 bg-error/10 rounded-lg flex items-center justify-center">
+            <TrendingUp size={24} class="text-error" />
+          </div>
+          <div>
+            <h3 class="font-semibold text-lg mb-2">falta de progresión</h3>
+            <p class="text-sm text-muted mb-3">
+              sin plan estructurado para mejorar nivel y rendimiento
+            </p>
+            <div class="flex items-center gap-2 text-success">
+              <CheckCircle2 size={16} />
+              <span class="text-sm font-medium">rutas adaptadas a tu progreso</span>
+            </div>
+          </div>
+        </div>
+      </Card>
+
+      <!-- Problem 5 -->
+      <Card>
+        <div class="flex items-start gap-4">
+          <div class="flex-shrink-0 w-12 h-12 bg-error/10 rounded-lg flex items-center justify-center">
+            <Shield size={24} class="text-error" />
+          </div>
+          <div>
+            <h3 class="font-semibold text-lg mb-2">eventos costosos</h3>
+            <p class="text-sm text-muted mb-3">
+              organizadores gastan en reconocimiento manual de terreno
+            </p>
+            <div class="flex items-center gap-2 text-success">
+              <CheckCircle2 size={16} />
+              <span class="text-sm font-medium">50% reducción en costos</span>
+            </div>
+          </div>
+        </div>
+      </Card>
+
+      <!-- Solution Highlight -->
+      <Card class="bg-primary-subtle border-primary">
+        <div class="flex items-start gap-4">
+          <div class="flex-shrink-0 w-12 h-12 bg-primary rounded-lg flex items-center justify-center">
+            <CheckCircle2 size={24} class="text-foreground" />
+          </div>
+          <div>
+            <h3 class="font-semibold text-lg mb-2">ranndoner soluciona todo</h3>
+            <p class="text-sm text-foreground/80 mb-3">
+              ia avanzada + datos verificados = rutas perfectas en segundos
+            </p>
+            <div class="flex items-center gap-2 text-foreground">
+              <span class="text-sm font-bold">empieza gratis hoy</span>
+            </div>
+          </div>
+        </div>
+      </Card>
+    </div>
+  </Container>
+</section>

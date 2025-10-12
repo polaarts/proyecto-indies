@@ -1,0 +1,192 @@
+---
+import Container from './Container.astro';
+import { Instagram, Twitter, Youtube } from 'lucide-astro';
+---
+
+<footer class="bg-foreground text-white pt-16 pb-8">
+  <Container>
+    <div class="grid md:grid-cols-2 lg:grid-cols-5 gap-12 mb-12">
+      <!-- Brand Column -->
+      <div class="lg:col-span-2">
+        <div class="mb-6">
+          <h3 class="font-display text-2xl font-bold mb-2">
+            <span class="text-primary">Ranndoner</span>
+          </h3>
+          <p class="text-white/70 leading-relaxed">
+            La plataforma especializada en generación inteligente de rutas de ciclismo.
+            Pedalea más, planifica menos.
+          </p>
+        </div>
+
+        <!-- Social Media -->
+        <div class="flex gap-4">
+          <a
+            href="https://instagram.com/ranndoner"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="w-10 h-10 bg-white/10 hover:bg-primary rounded-lg flex items-center justify-center transition-colors"
+            aria-label="Instagram"
+          >
+            <Instagram size={20} />
+          </a>
+          <a
+            href="https://twitter.com/ranndoner"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="w-10 h-10 bg-white/10 hover:bg-primary rounded-lg flex items-center justify-center transition-colors"
+            aria-label="Twitter"
+          >
+            <Twitter size={20} />
+          </a>
+          <a
+            href="https://strava.com/clubs/ranndoner"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="w-10 h-10 bg-white/10 hover:bg-primary rounded-lg flex items-center justify-center transition-colors"
+            aria-label="Strava"
+          >
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M15.387 17.944l-2.089-4.116h-3.065L15.387 24l5.15-10.172h-3.066m-7.008-5.599l2.836 5.598h4.172L10.463 0l-7 13.828h4.169"></path>
+            </svg>
+          </a>
+          <a
+            href="https://youtube.com/@ranndoner"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="w-10 h-10 bg-white/10 hover:bg-primary rounded-lg flex items-center justify-center transition-colors"
+            aria-label="YouTube"
+          >
+            <Youtube size={20} />
+          </a>
+        </div>
+      </div>
+
+      <!-- Product Column -->
+      <div>
+        <h4 class="font-semibold text-lg mb-4">Producto</h4>
+        <ul class="space-y-3">
+          <li>
+            <a href="#" class="text-white/70 hover:text-primary transition-colors">
+              Características
+            </a>
+          </li>
+          <li>
+            <a href="#" class="text-white/70 hover:text-primary transition-colors">
+              Precios
+            </a>
+          </li>
+          <li>
+            <a href="#" class="text-white/70 hover:text-primary transition-colors">
+              Para Organizadores
+            </a>
+          </li>
+          <li>
+            <a href="#" class="text-white/70 hover:text-primary transition-colors">
+              App Móvil
+            </a>
+          </li>
+          <li>
+            <a href="#" class="text-white/70 hover:text-primary transition-colors">
+              API
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Company Column -->
+      <div>
+        <h4 class="font-semibold text-lg mb-4">Compañía</h4>
+        <ul class="space-y-3">
+          <li>
+            <a href="#" class="text-white/70 hover:text-primary transition-colors">
+              Sobre Nosotros
+            </a>
+          </li>
+          <li>
+            <a href="#" class="text-white/70 hover:text-primary transition-colors">
+              Blog
+            </a>
+          </li>
+          <li>
+            <a href="#" class="text-white/70 hover:text-primary transition-colors">
+              Carreras
+            </a>
+          </li>
+          <li>
+            <a href="#" class="text-white/70 hover:text-primary transition-colors">
+              Prensa
+            </a>
+          </li>
+          <li>
+            <a href="#" class="text-white/70 hover:text-primary transition-colors">
+              Contacto
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Resources Column -->
+      <div>
+        <h4 class="font-semibold text-lg mb-4">Recursos</h4>
+        <ul class="space-y-3">
+          <li>
+            <a href="#" class="text-white/70 hover:text-primary transition-colors">
+              Centro de Ayuda
+            </a>
+          </li>
+          <li>
+            <a href="#" class="text-white/70 hover:text-primary transition-colors">
+              Comunidad
+            </a>
+          </li>
+          <li>
+            <a href="#" class="text-white/70 hover:text-primary transition-colors">
+              Guías
+            </a>
+          </li>
+          <li>
+            <a href="#" class="text-white/70 hover:text-primary transition-colors">
+              Webinars
+            </a>
+          </li>
+          <li>
+            <a href="#" class="text-white/70 hover:text-primary transition-colors">
+              Estado del Servicio
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="pt-8 border-t border-white/10">
+      <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+        <p class="text-sm text-white/60 text-center md:text-left">
+          © 2025 Ranndoner. Todos los derechos reservados.
+        </p>
+
+        <div class="flex flex-wrap justify-center gap-6">
+          <a href="#" class="text-sm text-white/60 hover:text-primary transition-colors">
+            Términos de Servicio
+          </a>
+          <a href="#" class="text-sm text-white/60 hover:text-primary transition-colors">
+            Privacidad
+          </a>
+          <a href="#" class="text-sm text-white/60 hover:text-primary transition-colors">
+            Cookies
+          </a>
+          <a href="#" class="text-sm text-white/60 hover:text-primary transition-colors">
+            Legal
+          </a>
+        </div>
+      </div>
+
+      <!-- Made with love message -->
+      <div class="mt-6 text-center">
+        <p class="text-xs text-white/40">
+          Hecho con 💛 para la comunidad ciclista global
+        </p>
+      </div>
+    </div>
+  </Container>
+</footer>

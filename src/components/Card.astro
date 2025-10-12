@@ -1,0 +1,17 @@
+---
+export interface Props {
+  hover?: boolean;
+  class?: string;
+}
+
+const {
+  hover = true,
+  class: className = '',
+} = Astro.props;
+
+const hoverStyles = hover ? 'transition-all duration-300 hover:border-primary hover:shadow-xl hover:-translate-y-1' : '';
+---
+
+<div class={`bg-white border border-border rounded-xl p-6 ${hoverStyles} ${className}`}>
+  <slot />
+</div>
