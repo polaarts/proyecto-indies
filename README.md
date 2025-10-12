@@ -1,6 +1,13 @@
-# Ranndoner Landing Page
+# Ranndoner
 
-Landing page profesional para Ranndoner, la plataforma especializada en generación inteligente de rutas de ciclismo.
+### **El Problema**
+
+Planificar una buena ruta ciclista es una pesadilla. Los ciclistas pierden horas buscando recorridos seguros y atractivos, terminando a menudo en rutas monótonas o peligrosas. Para los organizadores de eventos, los costos de exploración y la logística son un obstáculo gigante, mientras que las comunidades locales se pierden el potencial del turismo ciclista.
+
+### **La Solución**
+
+**Ranndoner**, una plataforma inteligente que genera rutas de ciclismo óptimas con un solo clic. El algoritmo crea recorridos a medida según el perfil y objetivos. Para organizadores, se ofrece una suite de planificación profesional que reduce costos y eleva la seguridad. Todo validado por la comunidad y con una capa de servicios de soporte para que la única preocupación sea pedalear.
+
 
 ## 🚀 Tecnologías
 
